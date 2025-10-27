@@ -1,0 +1,51 @@
+================================================================
+     CHATBOX - REAL-TIME CHAT APPLICATION
+================================================================
+
+QUICK START COMMANDS:
+=====================
+
+Windows:
+  Double-click: start.bat
+
+Linux/Mac:
+  chmod +x start.sh
+  ./start.sh
+
+Manual Start:
+--------------
+# Terminal 1 - Backend
+cd backend
+npm install
+npm start
+
+# Terminal 2 - Frontend  
+cd frontend
+npm install
+npm start
+
+OPEN IN BROWSER:
+  http://localhost:3000
+
+FIRST TIME USE:
+  1. Click "Sign up"
+  2. Create account
+  3. Search for users and follow them
+  4. Start chatting!
+
+FEATURES:
+  ✓ Real-time messaging with Socket.io
+  ✓ Follow request system (like Instagram)
+  ✓ User profiles with followers/following
+  ✓ Search users
+  ✓ JWT authentication
+  ✓ MongoDB storage
+  ✓ Beautiful modern UI
+
+TROUBLESHOOTING:
+  - Make sure MongoDB is connected
+  - Check both servers are running
+  - Port 3000 (frontend) and 5000 (backend) should be free
+
+================================================================
+
